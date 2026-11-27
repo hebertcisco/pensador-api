@@ -10,7 +10,7 @@ import Routes from '../modules/routes/routes';
 import { BODY_PARSER_LIMIT, MORGAN_FORMAT } from '..';
 
 export class App {
-  public application: Application;
+  public application!: Application;
   public constructor() {
     this.initialize();
   }
