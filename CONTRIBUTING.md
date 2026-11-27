@@ -5,14 +5,14 @@ tests, and focused pull requests are welcome.
 
 ## Development setup
 
-Requirements: Node.js 20+ and npm.
+Requirements: Node.js 20+ and Bun 1.4.4.
 
 ```bash
 git clone https://github.com/hebertcisco/pensador-api.git
 cd pensador-api
-npm ci
+bun install --frozen-lockfile
 cp .env.example .env
-npm run dev
+bun run dev
 ```
 
 The app runs at `http://localhost:3000`. See the README for the supported
@@ -23,10 +23,10 @@ environment variables and API endpoints.
 Run the checks relevant to your change:
 
 ```bash
-npm test
-npm run typecheck
-npm run build
-npm run format:check
+bun run test
+bun run typecheck
+bun run build
+bun run format:check
 ```
 
 Add or update Jest tests when changing behavior. Keep pull requests focused,
