@@ -1,7 +1,6 @@
 import helmet from 'helmet';
 import cors from 'cors';
 import compression from 'compression';
-import bodyParser from 'body-parser';
 import morgan from 'morgan';
 import express from 'express';
 
@@ -21,9 +20,9 @@ export class App {
     this.application.use(cors());
     this.application.use(helmet());
     this.application.use(compression());
-    this.application.use(bodyParser.json({ limit: BODY_PARSER_LIMIT }));
+    this.application.use(express.json({ limit: BODY_PARSER_LIMIT }));
     this.application.use(
-      bodyParser.urlencoded({ limit: BODY_PARSER_LIMIT, extended: true })
+      express.urlencoded({ limit: BODY_PARSER_LIMIT, extended: true })
     );
     this.application.use(morgan(MORGAN_FORMAT));
     this.application.use(Routes);

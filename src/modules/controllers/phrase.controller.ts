@@ -6,12 +6,12 @@ import type { ResultInterface } from '../../shared/interfaces';
 
 export class PhraseController {
   public async read(req: Request, res: Response): Promise<void> {
-    const max: string | any = req.query.max;
-    const term: string | any = req.query.term;
+    const max = Number.parseInt(String(req.query.max ?? ''), 10);
+    const term = typeof req.query.term === 'string' ? req.query.term : undefined;
 
     const phrase: ResultInterface = await pensador({
       term: term || DEFAULT_AUTHOR || 'Jesus Cristo',
-      max: parseInt(max) || 10,
+      max: Number.isFinite(max) && max > 0 ? max : 10,
     });
     const result = {
       termoDePesquisa: phrase.searchTerm,
