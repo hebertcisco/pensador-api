@@ -40,6 +40,10 @@
     "tsx": "^4.20.6",
     "typescript": "^5.9.3"
   },
+  "overrides": {
+    "@jridgewell/gen-mapping": "0.3.8",
+    "@jridgewell/trace-mapping": "0.3.25"
+  },
   "description": "Frases do Pensador via WebScraping",
   "repository": {
     "type": "git",
@@ -57,5 +61,8 @@
   "bugs": {
     "url": "https://github.com/hebertcisco/pensador-api/issues"
   },
-  "homepage": "https://github.com/hebertcisco/pensador-api#readme"
+  "homepage": "https://github.com/hebertcisco/pensador-api#readme",
+  "patchedDependencies": {
+    "pensador-promise@0.4.6": "patches/pensador-promise@0.4.6.patch"
+  }
 }

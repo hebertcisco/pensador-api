@@ -1,0 +1,44 @@
+diff --git a/lib/utils/extractAuthors.js b/lib/utils/extractAuthors.js
+index 359c4d720b61aa64713aad15ecb0cc8fae75618a..a835132ed44ee9b8378480ca4c7bf9ee025dabec 100644
+--- a/lib/utils/extractAuthors.js
++++ b/lib/utils/extractAuthors.js
+@@ -12,7 +12,7 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
+     return (mod && mod.__esModule) ? mod : { "default": mod };
+ };
+ Object.defineProperty(exports, "__esModule", { value: true });
+-const cheerio_1 = __importDefault(require("cheerio"));
++const cheerio_1 = require("cheerio");
+ /**
+  * Remove duplicate author links based on their href
+  * @param items - Array of author links
+@@ -39,7 +39,7 @@ function uniqueByHref(items) {
+ function extractAuthors(htmlContent) {
+     return __awaiter(this, void 0, void 0, function* () {
+         try {
+-            const $ = cheerio_1.default.load(htmlContent);
++            const $ = cheerio_1.load(htmlContent);
+             const authors = [];
+             $('a[href]').each(function () {
+                 const href = ($(this).attr('href') || '').trim();
+diff --git a/lib/utils/extractHTML.js b/lib/utils/extractHTML.js
+index 97417842b2af15e97e40c0d99277d884b73c2bc4..09aa0d61b4b48db29a3c9bc3b99a1ccc250bb6a9 100644
+--- a/lib/utils/extractHTML.js
++++ b/lib/utils/extractHTML.js
+@@ -12,7 +12,7 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
+     return (mod && mod.__esModule) ? mod : { "default": mod };
+ };
+ Object.defineProperty(exports, "__esModule", { value: true });
+-const cheerio_1 = __importDefault(require("cheerio"));
++const cheerio_1 = require("cheerio");
+ /**
+  * Extract phrases and pagination info from the HTML content of a phrases page
+  * @param htmlContent - HTML content of the phrases page
+@@ -22,7 +22,7 @@ function extractHTML(htmlContent) {
+     return __awaiter(this, void 0, void 0, function* () {
+         try {
+             const phrases = [];
+-            const $ = cheerio_1.default.load(htmlContent);
++            const $ = cheerio_1.load(htmlContent);
+             $('.thought-card').each(function (i, e) {
+                 void i;
+                 void e;
