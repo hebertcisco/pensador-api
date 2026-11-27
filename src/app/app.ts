@@ -7,7 +7,7 @@ import express from 'express';
 import type { Application } from 'express';
 
 import Routes from '../modules/routes/routes';
-import { BODY_PARSER_LIMIT, MORGAN_FORMAT } from '..';
+import { BODY_PARSER_LIMIT, MORGAN_FORMAT } from '../shared/constants';
 
 export class App {
   public application!: Application;
