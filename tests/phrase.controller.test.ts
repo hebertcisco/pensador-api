@@ -54,10 +54,7 @@ describe('PhraseController', () => {
   });
 
   it('uses defaults when query parameters are absent', async () => {
-    await phraseController.read(
-      { query: {} } as unknown as Request,
-      response
-    );
+    await phraseController.read({ query: {} } as unknown as Request, response);
 
     expect(search).toHaveBeenCalledWith({ term: 'Jesus Cristo', max: 10 });
   });
