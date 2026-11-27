@@ -15,4 +15,3 @@ contact_links:
   - name: Report a security vulnerability (private)
     url: https://github.com/hebertcisco/pensador-api/security/advisories/new
     about: Please report security issues via GitHub Security Advisories.
-
