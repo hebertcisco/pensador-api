@@ -40,10 +40,6 @@
     "tsx": "^4.20.6",
     "typescript": "^5.9.3"
   },
-  "overrides": {
-    "@jridgewell/gen-mapping": "0.3.8",
-    "@jridgewell/trace-mapping": "0.3.25"
-  },
   "description": "Frases do Pensador via WebScraping",
   "repository": {
     "type": "git",
