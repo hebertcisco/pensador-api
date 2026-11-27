@@ -7,7 +7,8 @@ import type { ResultInterface } from '../../shared/interfaces';
 export class PhraseController {
   public async read(req: Request, res: Response): Promise<void> {
     const max = Number.parseInt(String(req.query.max ?? ''), 10);
-    const term = typeof req.query.term === 'string' ? req.query.term : undefined;
+    const term =
+      typeof req.query.term === 'string' ? req.query.term : undefined;
 
     const phrase: ResultInterface = await pensador({
       term: term || DEFAULT_AUTHOR,
