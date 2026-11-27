@@ -10,7 +10,7 @@ export class PhraseController {
     const term = typeof req.query.term === 'string' ? req.query.term : undefined;
 
     const phrase: ResultInterface = await pensador({
-      term: term || DEFAULT_AUTHOR || 'Jesus Cristo',
+      term: term || DEFAULT_AUTHOR,
       max: Number.isFinite(max) && max > 0 ? max : 10,
     });
     const result = {
