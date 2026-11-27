@@ -2,5 +2,20 @@
   "preset": "ts-jest",
   "testEnvironment": "node",
   "testMatch": ["<rootDir>/tests/**/*.test.ts"],
-  "clearMocks": true
+  "clearMocks": true,
+  "collectCoverageFrom": [
+    "src/**/*.ts",
+    "!src/**/*.d.ts",
+    "!src/**/interfaces/**",
+    "!src/**/index.ts",
+    "!src/server.ts"
+  ],
+  "coverageThreshold": {
+    "global": {
+      "branches": 100,
+      "functions": 100,
+      "lines": 100,
+      "statements": 100
+    }
+  }
 }
