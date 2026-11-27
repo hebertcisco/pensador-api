@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "rootDir": ".",
+    "outDir": "dist",
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "noEmitOnError": true,
+    "types": ["node", "jest"]
+  },
+  "include": ["src/**/*.ts", "api/**/*.ts", "tests/**/*.ts"],
+  "exclude": ["node_modules", "dist"]
+}
