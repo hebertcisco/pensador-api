@@ -1,5 +1,5 @@
-import pensador from 'pensador-promise';
 import type { Request, Response } from 'express';
+import pensador from 'pensador-promise';
 
 import { DEFAULT_AUTHOR } from '../../shared/constants';
 import type { ResultInterface } from '../../shared/interfaces';
