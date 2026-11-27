@@ -44,7 +44,7 @@ Paste relevant logs, stack traces, or console output. Please sanitize secrets.
 
 ## Environment
 
-- Package version (from `package.json` or `npm ls pensador-api`):
+- Package version (from `package.json` or `bun pm ls`):
 - Node.js version (`node -v`):
 - OS and version:
 - Runtime: local | Docker | Vercel | other (specify)
