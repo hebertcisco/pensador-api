@@ -24,14 +24,14 @@ Use o serviço com moderação e respeite os limites do site de origem.
 
 ## Desenvolvimento
 
-Requisitos: Node.js 20 ou superior e npm.
+Requisitos: Node.js 20 ou superior e [Bun 1.4.4](https://bun.sh/).
 
 ```bash
 git clone https://github.com/hebertcisco/pensador-api.git
 cd pensador-api
-npm ci
+bun install --frozen-lockfile
 cp .env.example .env
-npm run dev
+bun run dev
 ```
 
 O servidor local inicia em `http://localhost:3000`. As variáveis opcionais são
@@ -39,10 +39,10 @@ O servidor local inicia em `http://localhost:3000`. As variáveis opcionais são
 estão descritos em `.env.example`.
 
 ```bash
-npm test             # testes Jest
-npm run typecheck    # verificação TypeScript
-npm run build        # compila para dist/
-npm start            # executa o build
+bun run test         # testes Jest
+bun run typecheck    # verificação TypeScript
+bun run build        # compila para dist/
+bun run start        # executa o build
 ```
 
 ## Deploy na Vercel
