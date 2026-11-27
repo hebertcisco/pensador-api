@@ -3,7 +3,9 @@
   "version": "1.0.1",
   "main": "dist/server.js",
   "packageManager": "bun@1.4.4",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "license": "MIT",
   "scripts": {
     "build": "tsc -p tsconfig.json",
@@ -37,6 +39,10 @@
     "ts-jest": "^29.4.5",
     "tsx": "^4.20.6",
     "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "@jridgewell/gen-mapping": "0.3.8",
+    "@jridgewell/trace-mapping": "0.3.25"
   },
   "description": "Frases do Pensador via WebScraping",
   "repository": {
