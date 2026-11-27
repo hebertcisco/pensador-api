@@ -43,4 +43,13 @@ describe('PhraseController', () => {
 
     expect(search).toHaveBeenCalledWith({ term: 'Jesus Cristo', max: 10 });
   });
+
+  it('uses the default term for an empty string and rejects a nonnumeric limit', async () => {
+    await phraseController.read(
+      { query: { term: '', max: 'not-a-number' } } as unknown as Request,
+      response
+    );
+
+    expect(search).toHaveBeenCalledWith({ term: 'Jesus Cristo', max: 10 });
+  });
 });
