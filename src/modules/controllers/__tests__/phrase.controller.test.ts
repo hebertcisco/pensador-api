@@ -1,7 +1,7 @@
 import type { Request, Response } from 'express';
 import pensador from 'pensador-promise';
 
-import phraseController from '../src/modules/controllers/phrase.controller';
+import phraseController from '../phrase.controller';
 
 jest.mock('pensador-promise', () => jest.fn());
 

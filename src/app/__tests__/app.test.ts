@@ -3,7 +3,7 @@ import { once } from 'node:events';
 import { createServer, type Server } from 'node:http';
 
 import pensador from 'pensador-promise';
-import application from '../src';
+import application from '../../';
 
 jest.mock('pensador-promise', () => jest.fn());
 

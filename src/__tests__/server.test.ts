@@ -1,13 +1,13 @@
-import { PORT } from '../src/shared/constants';
+import { PORT } from '../shared/constants';
 
 describe('server entry point', () => {
   it('starts on the configured port and logs its address', () => {
     const listen = jest.fn();
-    jest.doMock('../src', () => ({ __esModule: true, default: { listen } }));
+    jest.doMock('..', () => ({ __esModule: true, default: { listen } }));
     const log = jest.spyOn(console, 'log').mockImplementation();
 
     jest.isolateModules(() => {
-      require('../src/server');
+      require('../server');
     });
 
     expect(listen).toHaveBeenCalledWith(PORT, expect.any(Function));
