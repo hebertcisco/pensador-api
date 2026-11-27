@@ -7,8 +7,7 @@
     "src/**/*.ts",
     "!src/**/*.d.ts",
     "!src/**/interfaces/**",
-    "!src/**/index.ts",
-    "!src/server.ts"
+    "!src/**/index.ts"
   ],
   "coverageThreshold": {
     "global": {
