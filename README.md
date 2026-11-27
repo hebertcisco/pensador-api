@@ -47,10 +47,11 @@ bun run start        # executa o build
 
 ## Deploy na Vercel
 
-A função `api/index.ts` expõe a aplicação Express e `vercel.json` encaminha as
-rotas para ela. Não é necessário configurar variáveis de ambiente para os
-padrões. Configure `PORT`, `DEFAULT_AUTHOR`, `BODY_PARSER_LIMIT` ou
-`MORGAN_FORMAT` apenas quando precisar substituir os valores padrão.
+O entrypoint `src/index.ts` exporta a aplicação Express para detecção automática
+pela Vercel; `vercel.json` mantém apenas o schema de configuração atual. Não é
+necessário configurar variáveis de ambiente para os padrões. Configure `PORT`,
+`DEFAULT_AUTHOR`, `BODY_PARSER_LIMIT` ou `MORGAN_FORMAT` apenas quando precisar
+substituir os valores padrão.
 
 ## Contribuir
 
